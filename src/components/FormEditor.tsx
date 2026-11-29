@@ -543,7 +543,7 @@ export function FormEditor({ data, activeStep, onStepChange, onChange }: FormEdi
               <div className="field-group">
                 <label htmlFor="p1-dob" className="field-label">০৫. জন্ম তারিখ</label>
                 <p id="p1-dob-hint" className="field-hint">
-                  ৩০ ডিসেম্বর ২০২৬ তারিখে বয়স সর্বোচ্চ ২৮ বছর হতে হবে।
+                  ৩০ নভেম্বর ২০২৬ তারিখে বয়স সর্বোচ্চ ২৮ বছর হতে হবে।
                 </p>
                 <input
                   id="p1-dob"
@@ -570,7 +570,7 @@ export function FormEditor({ data, activeStep, onStepChange, onChange }: FormEdi
                   <AlertTriangle size={18} aria-hidden="true" />
                 )}
                 <span>
-                  ৩০ ডিসেম্বর ২০২৬ তারিখে আপনার হিসাবকৃত বয়স: <strong>{ageInfo.formattedBn}</strong>
+                  ৩০ নভেম্বর ২০২৬ তারিখে আপনার হিসাবকৃত বয়স: <strong>{ageInfo.formattedBn}</strong>
                   {ageInfo.isEligible
                     ? ' — যোগ্যতার সীমার (১৮ থেকে সর্বোচ্চ ২৮ বছর) মধ্যে আছে।'
                     : ' — সতর্কতা: নীতিমালা অনুযায়ী বয়স ১৮ থেকে সর্বোচ্চ ২৮ বছরের মধ্যে হতে হবে।'}
