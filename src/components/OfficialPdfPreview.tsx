@@ -160,7 +160,7 @@ export const OfficialPdfPreview = forwardRef<HTMLDivElement, OfficialPdfPreviewP
 
             <div className="form-center-heading">
               <div className="form-title-lg">আবেদন ফরম</div>
-              <div className="form-deadline"> (আবেদন জমাদানের সর্বশেষ তারিখ ৩০ নভেম্বর ২০২৬। মানিকগঞ্জ, ফেনী, ভ োলা, নওগ াঁ, হবিগঞ্জ, ঝিনাইদহ, নেত্রক োণা ও রংপুর ব্যতীত) </div>
+              <div className="form-deadline"> (আবেদন জমাদানের সর্বশেষ তারিখ ৩০ নভেম্বর ২০২৬। মানিকগঞ্জ, ফেনী, ভোলা, নওগাঁ, হবিগঞ্জ, ঝিনাইদহ, নেত্রকোণা ও রংপুর ব্যতীত) </div>
             </div>
 
             {/* Office Use Table */}
